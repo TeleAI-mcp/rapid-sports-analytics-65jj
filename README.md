@@ -1,2 +1,3 @@
-# rapid-sports-analytics-65jj
+# Rapid Sports Analytics 65Jj
+
 A repository to test GitHub automation for issue management.
